@@ -1,0 +1,21 @@
+# Java specific
+   *.class
+   *.war
+   *.ear
+   hs_err_pid*
+   
+   # IDE specific
+   .idea/
+   *.iml
+   .vscode/
+   .settings/
+   .classpath
+   .project
+   
+   # Maven/Gradle
+   target/
+   build/
+   .gradle/
+   
+   # Misc
+   .DS_Store
